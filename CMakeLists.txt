@@ -1,4 +1,5 @@
 # == DO NEVER EDIT THE NEXT LINES for Raspberry Pi Pico VS Code Extension to work ==
+
 if(WIN32)
     set(USERHOME $ENV{USERPROFILE})
 else()
@@ -33,7 +34,7 @@ elseif(DEFINED ENV{UNITY_PATH})
     set(UNITY_PATH $ENV{UNITY_PATH})
 else()
 # Default to the submodule
-    set(UNITY_PATH lib/unity)
+    set(UNITY_PATH lib/Unity)
 endif()
 
 if(DEFINED ENV{OPENOCD_PATH})
