@@ -15,7 +15,7 @@ elseif (DEFINED ENV{PICO_SDK_PATH})
     set(PICO_SDK_PATH $ENV{PICO_SDK_PATH})
 else()
 # Use the submodule
-    set(PICO_SDK_PATH /home/andi/advemb_lab2/andi_connor_lab2/lib/pico-sdk)
+    set(PICO_SDK_PATH lib/pico-sdk)
 endif()
 
 if (DEFINED FREERTOS_PATH)
@@ -25,7 +25,7 @@ elseif(DEFINED ENV{FREERTOS_PATH})
     set(FREERTOS_PATH $ENV{FREERTOS_PATH})
 else()
 # Default use the submodule.
-    set(FREERTOS_PATH /home/andi/advemb_lab2/andi_connor_lab2/lib/freertos)
+    set(FREERTOS_PATH lib/freertos)
 endif()
 if (DEFINED UNITY_PATH)
 # Already defined, e.g. -D flag
@@ -34,7 +34,7 @@ elseif(DEFINED ENV{UNITY_PATH})
     set(UNITY_PATH $ENV{UNITY_PATH})
 else()
 # Default to the submodule
-    set(UNITY_PATH /home/andi/advemb_lab2/andi_connor_lab2/lib/Unity)
+    set(UNITY_PATH lib/Unity)
 endif()
 
 if(DEFINED ENV{OPENOCD_PATH})
