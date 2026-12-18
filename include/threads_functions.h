@@ -4,9 +4,11 @@
 #include <FreeRTOS.h>
 #include <semphr.h>
 
-void countThread(int* _count, SemaphoreHandle_t* _semaphore);
+int doLoop(int* _count, SemaphoreHandle_t* _semaphore, char* name);
 
-void blinkThread(int* _count, SemaphoreHandle_t* _semaphore);
+void deadlock(SemaphoreHandle_t* semaphoreA, SemaphoreHandle_t* semaphoreB);
+
+int orphan(SemaphoreHandle_t* semaphore, TickType_t timeout, int* count);
 
 int incrementCount(int* _count);
 
